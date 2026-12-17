@@ -1,0 +1,8 @@
+&PROJWFC
+    outdir = './'
+    prefix = '19232529'
+    Emin = -15.0
+    Emax = 15.0
+    DeltaE = 0.02
+    filpdos = '19232529'
+/

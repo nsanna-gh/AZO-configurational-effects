@@ -1,0 +1,22 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary computational directories
+work/
+*.save/
+*.wfc*
+*.hub1
+
+# Large native BTP2 integration files
+*.btj
+
+# Temporary and editor files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

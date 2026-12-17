@@ -1,0 +1,8 @@
+&PROJWFC
+    outdir = './'
+    prefix = 'zno_wurtzite'
+    Emin = -15.0
+    Emax = 15.0
+    DeltaE = 0.02
+    filpdos = 'zno_wurtzite'
+/

@@ -1,0 +1,97 @@
+
+==================================================
+SYSTEM:    AZO_6.25
+DIRECTORY: /bigdata/n.sanna/AZO/NEW/azo_site19
+PREFIX:    zno_site19
+==================================================
+Al: 1 atoms, 2 orbital contributions
+O: 16 atoms, 32 orbital contributions
+Zn: 15 atoms, 45 orbital contributions
+
+=== VALIDATION ===
+Atomic PDOS files: 79
+Energy grid points: 1279
+Energy range (eV): -10.55 15.01
+Element/orbital maximum difference: 5.684341886080802e-14
+Relative L2 error vs QE pdos_tot: 0.0017186741861325446
+Integrated closure vs QE pdos_tot: 1.0000247085507934
+
+Output directory: pdos_aggregated_new
+
+==================================================
+SYSTEM:    AZO_12.50A
+DIRECTORY: /bigdata/n.sanna/AZO/Al234/1923
+PREFIX:    1923
+==================================================
+Al: 2 atoms, 4 orbital contributions
+O: 16 atoms, 32 orbital contributions
+Zn: 14 atoms, 42 orbital contributions
+
+=== VALIDATION ===
+Atomic PDOS files: 78
+Energy grid points: 1280
+Energy range (eV): -10.571 15.009
+Element/orbital maximum difference: 1.7053025658242404e-13
+Relative L2 error vs QE pdos_tot: 0.001709927707035604
+Integrated closure vs QE pdos_tot: 0.9997508158836779
+
+Output directory: pdos_aggregated_new
+
+==================================================
+SYSTEM:    AZO_12.50B
+DIRECTORY: /bigdata/n.sanna/AZO/Al234/1925
+PREFIX:    1925
+==================================================
+Al: 2 atoms, 4 orbital contributions
+O: 16 atoms, 32 orbital contributions
+Zn: 14 atoms, 42 orbital contributions
+
+=== VALIDATION ===
+Atomic PDOS files: 78
+Energy grid points: 1295
+Energy range (eV): -10.875 15.005
+Element/orbital maximum difference: 5.684341886080802e-14
+Relative L2 error vs QE pdos_tot: 0.0021772129079798645
+Integrated closure vs QE pdos_tot: 0.9998945291305424
+
+Output directory: pdos_aggregated_new
+
+==================================================
+SYSTEM:    AZO_18.75
+DIRECTORY: /bigdata/n.sanna/AZO/Al234/192325
+PREFIX:    192325
+==================================================
+Al: 3 atoms, 6 orbital contributions
+O: 16 atoms, 32 orbital contributions
+Zn: 13 atoms, 39 orbital contributions
+
+=== VALIDATION ===
+Atomic PDOS files: 77
+Energy grid points: 1299
+Energy range (eV): -10.96 15.0
+Element/orbital maximum difference: 1.1368683772161603e-13
+Relative L2 error vs QE pdos_tot: 0.0017495925252883563
+Integrated closure vs QE pdos_tot: 0.9997590566191576
+
+Output directory: pdos_aggregated_new
+
+==================================================
+SYSTEM:    AZO_25.00
+DIRECTORY: /bigdata/n.sanna/AZO/Al234/19232529
+PREFIX:    19232529
+==================================================
+Al: 4 atoms, 8 orbital contributions
+O: 16 atoms, 32 orbital contributions
+Zn: 12 atoms, 36 orbital contributions
+
+=== VALIDATION ===
+Atomic PDOS files: 76
+Energy grid points: 1304
+Energy range (eV): -11.052 15.008
+Element/orbital maximum difference: 8.526512829121202e-14
+Relative L2 error vs QE pdos_tot: 0.0017718517446504646
+Integrated closure vs QE pdos_tot: 0.9997460911857873
+
+Output directory: pdos_aggregated_new
+
+All PDOS aggregations completed.

@@ -1,0 +1,8 @@
+&DOS
+    prefix = '192325'
+    outdir = './'
+    fildos = '192325.dos'
+    Emin = -15.0
+    Emax = 15.0
+    DeltaE = 0.02
+/

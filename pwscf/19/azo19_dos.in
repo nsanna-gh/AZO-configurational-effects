@@ -1,0 +1,8 @@
+&DOS
+    prefix = 'zno_site19'
+    outdir = './'
+    fildos = 'zno_site19.dos'
+    Emin = -15.0
+    Emax = 15.0
+    DeltaE = 0.02
+/

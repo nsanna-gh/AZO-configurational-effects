@@ -1,0 +1,15 @@
+This repository uses separate licenses for code and research data.
+
+Original Python and Bash code:
+    MIT License (see LICENSE-CODE)
+
+Original research data, numerical results and figures:
+    Creative Commons Attribution 4.0 International
+    (see LICENSE-DATA)
+
+Third-party pseudopotentials, software and externally sourced data
+are not covered by these licenses and retain their original
+licensing conditions.
+
+The pseudopotentials were obtained from:
+https://pseudopotentials.quantum-espresso.org/

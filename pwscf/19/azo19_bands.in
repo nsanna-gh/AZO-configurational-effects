@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'zno_site19'
+    outdir = './'
+    filband = 'zno_site19.bands'
+    lsym = .true.
+/

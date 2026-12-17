@@ -1,0 +1,98 @@
+&CONTROL
+    calculation = 'relax'
+    restart_mode = 'from_scratch'
+    pseudo_dir = './'
+    outdir = './'
+    prefix = 'zno_wurtzite'
+    etot_conv_thr = 1.0D-6
+    forc_conv_thr = 1.0D-5
+    nstep = 200
+    tstress = .true.
+    tprnfor = .true.
+    verbosity = 'high'
+/
+
+&SYSTEM
+    ibrav = 0
+    nat = 32
+    ntyp = 2
+    ecutwfc = 60.0
+    ecutrho = 480.0
+    occupations = 'smearing'
+    smearing = 'gaussian'
+    degauss = 0.005
+    nspin = 1
+    tot_charge = 0
+    input_dft = 'PBE'
+    ! For better band gap description, consider using 'HSE' hybrid functional
+    ! Note: PBE underestimates ZnO band gap (~0.7 eV vs experimental ~3.37 eV)
+/
+
+&ELECTRONS
+    electron_maxstep = 200
+    conv_thr = 1.0D-8
+    mixing_beta = 0.7
+    mixing_mode = 'plain'
+    mixing_ndim = 8
+    diagonalization = 'david'
+    diago_david_ndim = 4
+    diago_full_acc = .true.
+/
+
+&IONS
+    ion_dynamics = 'bfgs'
+    upscale = 10.0
+/
+
+&CELL
+    cell_dynamics = 'bfgs'
+    press = 0.0
+    press_conv_thr = 0.5
+/
+
+ATOMIC_SPECIES
+Zn  65.38  Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF
+O   15.99  O.pbe-n-kjpaw_psl.0.1.UPF
+
+ATOMIC_POSITIONS angstrom
+Zn               1.6244965420        0.9364603685       -0.0937431278
+O                1.6245035105        0.9361611472        1.8900144472
+Zn              -0.0000200000        1.8752456959        2.5098325630
+O               -0.0000200000        1.8755337485        4.4935803471
+Zn               1.6245194177        0.9364336910        5.1132818172
+O                1.6245263369        0.9361453312        7.0970546941
+Zn              -0.0000200000        1.8752513493        7.7168641628
+O               -0.0000200000        1.8756053964        9.7005884733
+Zn               0.0000200000        3.7521630751       -0.0936098608
+O                0.0000200000        3.7518541405        1.8901445767
+Zn              -1.6245230861        4.6910062926        2.5097967943
+O               -1.6244982912        4.6912760440        4.4935693029
+Zn               0.0000200000        3.7521407317        5.1134251207
+O                0.0000200000        3.7518710651        7.0971355850
+Zn              -1.6245383733        4.6910037239        7.7167965283
+O               -1.6245068401        4.6912844538        9.7005821568
+Zn               4.8735234580        0.9364503685       -0.0937431278
+O                4.8735164895        0.9361511472        1.8900144472
+Zn               3.2489800000        1.8752588675        2.5098523384
+O                3.2489800000        1.8755471847        4.4936406003
+Zn               4.8735205823        0.9364336910        5.1132818172
+O                4.8735136631        0.9361453312        7.0970546941
+Zn               3.2489800000        1.8752753469        7.7168870600
+O                3.2489800000        1.8755859189        9.7006247529
+Zn               3.2490200000        3.7521899302       -0.0936514074
+O                3.2490200000        3.7518714081        1.8900882633
+Zn               1.6244830861        4.6910062926        2.5097967943
+O                1.6244582912        4.6912760440        4.4935693029
+Zn               3.2490200000        3.7521896555        5.1133448823
+O                3.2490200000        3.7518743812        7.0971073159
+Zn               1.6244983733        4.6910037239        7.7167965283
+O                1.6244668401        4.6912844538        9.7005821568
+
+CELL_PARAMETERS angstrom
+   6.498000   0.000000   0.000000
+  -3.249000   5.631000   0.000000
+   0.000000   0.000000  10.414000
+
+K_POINTS automatic
+6 6 4 0 0 0
+

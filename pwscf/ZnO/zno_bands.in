@@ -1,0 +1,6 @@
+&BANDS
+    prefix = 'zno_wurtzite'
+    outdir = './'
+    filband = 'zno_wurtzite.bands'
+    lsym = .true.
+/

@@ -1,0 +1,59 @@
+.
+├── [4.0K]  AZO_12.50A
+│   ├── [122M]  1923_interpolation.condtens
+│   ├── [206K]  AZO_12.50A_bands.dat
+│   ├── [ 48K]  AZO_12.50A_dos.dat
+│   ├── [ 65K]  AZO_12.50A_pdos_spd.dat
+│   ├── [1.2M]  data-file-schema.xml
+│   ├── [ 49K]  pdos_element_Al.dat
+│   ├── [ 49K]  pdos_element_O.dat
+│   └── [ 49K]  pdos_element_Zn.dat
+├── [4.0K]  AZO_12.50B
+│   ├── [121M]  1925_interpolation.condtens
+│   ├── [206K]  AZO_12.50B_bands.dat
+│   ├── [ 48K]  AZO_12.50B_dos.dat
+│   ├── [ 65K]  AZO_12.50B_pdos_spd.dat
+│   ├── [1.2M]  data-file-schema.xml
+│   ├── [ 49K]  pdos_element_Al.dat
+│   ├── [ 49K]  pdos_element_O.dat
+│   └── [ 49K]  pdos_element_Zn.dat
+├── [4.0K]  AZO_18.75
+│   ├── [118M]  192325_interpolation.condtens
+│   ├── [206K]  AZO_18.75_bands.dat
+│   ├── [ 48K]  AZO_18.75_dos.dat
+│   ├── [ 66K]  AZO_18.75_pdos_spd.dat
+│   ├── [1.2M]  data-file-schema.xml
+│   ├── [ 50K]  pdos_element_Al.dat
+│   ├── [ 50K]  pdos_element_O.dat
+│   └── [ 50K]  pdos_element_Zn.dat
+├── [4.0K]  AZO_25.00
+│   ├── [ 84M]  19232529_interpolation.condtens
+│   ├── [206K]  AZO_25.00_bands.dat
+│   ├── [ 48K]  AZO_25.00_dos.dat
+│   ├── [ 66K]  AZO_25.00_pdos_spd.dat
+│   ├── [1.2M]  data-file-schema.xml
+│   ├── [ 50K]  pdos_element_Al.dat
+│   ├── [ 50K]  pdos_element_O.dat
+│   └── [ 50K]  pdos_element_Zn.dat
+├── [4.0K]  AZO_6.25
+│   ├── [122M]  19_interpolation.condtens
+│   ├── [206K]  AZO_6.25_bands.dat
+│   ├── [ 48K]  AZO_6.25_dos.dat
+│   ├── [ 65K]  AZO_6.25_pdos_spd.dat
+│   ├── [2.5M]  data-file-schema.xml
+│   ├── [ 49K]  pdos_element_Al.dat
+│   ├── [ 49K]  pdos_element_O.dat
+│   └── [ 49K]  pdos_element_Zn.dat
+├── [4.0K]  ZnO
+│   ├── [1.2M]  data-file-schema.xml
+│   ├── [ 48K]  pdos_element_O.dat
+│   ├── [ 48K]  pdos_element_Zn.dat
+│   ├── [206K]  ZnO_bands.dat
+│   ├── [ 48K]  ZnO_dos.dat
+│   ├── [119M]  zno_interpolation.condtens
+│   └── [ 64K]  ZnO_pdos_spd.dat
+├── [ 13K]  AZO_electronic_analysis_driver_v2.ipynb
+├── [   0]  dataset_tree.txt
+└── [6.3K]  qe_transport_analysis.py
+
+6 directories, 50 files

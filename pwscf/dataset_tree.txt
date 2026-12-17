@@ -1,0 +1,110 @@
+.
+├── [4.0K]  19
+│   └── [4.6M]  azo19_relax.out
+├── [4.0K]  1923
+│   ├── [  92]  1923_bands.in
+│   ├── [1.4M]  1923_bands.out
+│   ├── [ 120]  1923_dos.in
+│   ├── [2.5K]  1923_dos.out
+│   ├── [3.4K]  1923_nscf_bands.in
+│   ├── [282K]  1923_nscf_bands.out
+│   ├── [3.1K]  1923_nscf_boltztrap.in
+│   ├── [4.1M]  1923_nscf_boltztrap_new.out
+│   ├── [4.1M]  1923_nscf_boltztrap.out
+│   ├── [3.1K]  1923_nscf_dos.in
+│   ├── [1.0M]  1923_nscf_dos.out
+│   ├── [ 65K]  1923_pdos_spd.dat
+│   ├── [ 121]  1923_projwfc_dos.in
+│   ├── [ 72M]  1923_projwfc_dos.out
+│   ├── [3.1K]  1923_scf_dos.in
+│   ├── [370K]  1923_scf_dos.out
+│   ├── [3.3K]  azo1923_relax.in
+│   ├── [3.4M]  azo1923_relax.out
+│   └── [  94]  azo_site1923_pdos_spd.dat
+├── [4.0K]  192325
+│   ├── [  96]  192325_bands.in
+│   ├── [1.4M]  192325_bands.out
+│   ├── [ 124]  192325_dos.in
+│   ├── [2.5K]  192325_dos.out
+│   ├── [3.4K]  192325_nscf_bands.in
+│   ├── [281K]  192325_nscf_bands.out
+│   ├── [3.1K]  192325_nscf_boltztrap.in
+│   ├── [4.1M]  192325_nscf_boltztrap.out
+│   ├── [3.1K]  192325_nscf_dos.in
+│   ├── [1.0M]  192325_nscf_dos.out
+│   ├── [ 66K]  192325_pdos_spd.dat
+│   ├── [ 125]  192325_projwfc_dos.in
+│   ├── [ 69M]  192325_projwfc_dos.out
+│   ├── [3.1K]  192325_scf_dos.in
+│   ├── [373K]  192325_scf_dos.out
+│   ├── [3.3K]  azo192325_relax.in
+│   └── [5.1M]  azo192325_relax.out
+├── [4.0K]  19232529
+│   ├── [ 100]  19232529_bands.in
+│   ├── [1.3M]  19232529_bands.out
+│   ├── [ 128]  19232529_dos.in
+│   ├── [2.5K]  19232529_dos.out
+│   ├── [3.4K]  19232529_nscf_bands.in
+│   ├── [280K]  19232529_nscf_bands.out
+│   ├── [3.1K]  19232529_nscf_boltztrap.in
+│   ├── [4.1M]  19232529_nscf_boltztrap.out
+│   ├── [3.1K]  19232529_nscf_dos.in
+│   ├── [1.0M]  19232529_nscf_dos.out
+│   ├── [ 66K]  19232529_pdos_spd.dat
+│   ├── [ 129]  19232529_projwfc_dos.in
+│   ├── [ 69M]  19232529_projwfc_dos.out
+│   ├── [3.2K]  19232529_scf_dos.in
+│   ├── [359K]  19232529_scf_dos.out
+│   ├── [3.3K]  azo19232529_relax.in
+│   └── [4.0M]  azo19232529_relax.out
+├── [4.0K]  192329
+│   ├── [3.3K]  azo192329_relax.in
+│   └── [5.3M]  azo192329_relax.out
+├── [4.0K]  1925
+│   ├── [  92]  1925_bands.in
+│   ├── [1.4M]  1925_bands.out
+│   ├── [ 120]  1925_dos.in
+│   ├── [2.5K]  1925_dos.out
+│   ├── [3.4K]  1925_nscf_bands.in
+│   ├── [282K]  1925_nscf_bands.out
+│   ├── [3.1K]  1925_nscf_boltztrap.in
+│   ├── [4.1M]  1925_nscf_boltztrap.out
+│   ├── [3.1K]  1925_nscf_dos.in
+│   ├── [1.0M]  1925_nscf_dos.out
+│   ├── [ 65K]  1925_pdos_spd.dat
+│   ├── [ 121]  1925_projwfc_dos.in
+│   ├── [ 69M]  1925_projwfc_dos.out
+│   ├── [3.1K]  1925_scf_dos.in
+│   ├── [386K]  1925_scf_dos.out
+│   ├── [3.3K]  azo1925_relax.in
+│   └── [4.7M]  azo1925_relax.out
+├── [4.0K]  192529
+│   ├── [3.3K]  azo192529_relax.in
+│   └── [4.9M]  azo192529_relax.out
+├── [4.0K]  1929
+│   ├── [3.3K]  azo1929_relax.in
+│   └── [4.7M]  azo1929_relax.out
+├── [4.0K]  23
+│   └── [5.1M]  azo23_relax.out
+├── [4.0K]  2325
+│   ├── [3.3K]  azo2325_relax.in
+│   └── [5.0M]  azo2325_relax.out
+├── [4.0K]  232529
+│   ├── [3.3K]  azo232529_relax.in
+│   └── [5.3M]  azo232529_relax.out
+├── [4.0K]  2329
+│   ├── [3.3K]  azo2329_relax.in
+│   └── [5.0M]  azo2329_relax.out
+├── [4.0K]  25
+│   └── [5.1M]  azo25_relax.out
+├── [4.0K]  2529
+│   ├── [3.3K]  azo2529_relax.in
+│   └── [3.4M]  azo2529_relax.out
+├── [4.0K]  29
+│   └── [5.1M]  azo29_relax.out
+├── [4.2K]  calc_cond_boltztrap.sh
+├── [   0]  dataset_tree.txt
+├── [1.7K]  energy_analysis.sh
+└── [3.2K]  workflow_pwscf.sh
+
+15 directories, 92 files

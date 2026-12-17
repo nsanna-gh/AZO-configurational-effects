@@ -1,0 +1,6 @@
+&BANDS
+    prefix = '1925'
+    outdir = './'
+    filband = '1925.bands'
+    lsym = .true.
+/

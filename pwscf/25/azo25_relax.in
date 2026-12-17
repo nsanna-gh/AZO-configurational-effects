@@ -1,0 +1,99 @@
+&CONTROL
+    calculation = 'relax'
+    restart_mode = 'from_scratch'
+    pseudo_dir = './'
+    outdir = './'
+    prefix = 'azo_6p25_25'
+    etot_conv_thr = 1.0D-6
+    forc_conv_thr = 1.0D-5
+    nstep = 200
+    tstress = .true.
+    tprnfor = .true.
+    verbosity = 'high'
+/
+
+&SYSTEM
+    ibrav = 0
+    nat = 32
+    ntyp = 3
+    ecutwfc = 60.0
+    ecutrho = 480.0
+    occupations = 'smearing'
+    smearing = 'gaussian'
+    degauss = 0.02
+    nspin = 1
+    tot_charge = 0
+    input_dft = 'PBE'
+    ! For better accuracy, consider using 'HSE' for hybrid functional
+    ! but this requires much more computational time
+/
+
+&ELECTRONS
+    electron_maxstep = 200
+    conv_thr = 1.0D-8
+    mixing_beta = 0.3
+    mixing_mode = 'plain'
+    mixing_ndim = 8
+    diagonalization = 'david'
+    diago_david_ndim = 4
+    diago_full_acc = .true.
+/
+
+&IONS
+    ion_dynamics = 'bfgs'
+    upscale = 10.0
+/
+
+&CELL
+    cell_dynamics = 'bfgs'
+    press = 0.0
+    press_conv_thr = 0.5
+/
+
+ATOMIC_SPECIES
+Zn  65.38  Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF
+Al  26.98  Al.pbe-n-kjpaw_psl.1.0.0.UPF  
+O   15.99  O.pbe-n-kjpaw_psl.0.1.UPF
+
+ATOMIC_POSITIONS angstrom
+Zn               1.6142566227        0.9425760877       -0.0908712197
+O                1.6228815587        0.9372385688        1.8745385998
+Zn              -0.0000200000        1.8753038707        2.5358361712
+O               -0.0000200000        1.8755821682        4.5130726893
+Zn               1.6298239243        0.9334825531        5.1172871312
+O                1.6343833387        0.9306525799        7.1217784116
+Zn              -0.0000200000        1.8753853376        7.6929875509
+O               -0.0000200000        1.8754863295        9.6837779483
+Zn               0.0000200000        3.7400007277       -0.0908296907
+O                0.0000200000        3.7498216198        1.8746463880
+Zn              -1.6181011845        4.6945745098        2.5116175273
+O               -1.6317797147        4.6869145829        4.4773268575
+Zn               0.0000200000        3.7580833124        5.1172761991
+O                0.0000200000        3.7631283036        7.1217540429
+Zn              -1.6273270638        4.6892957282        7.7054404268
+O               -1.7604274175        4.6124586024        9.7594327429
+Zn               4.8837633773        0.9425660877       -0.0908712197
+O                4.8751384413        0.9372285688        1.8745385998
+Zn               3.2489800000        1.8680538097        2.5115315104
+O                3.2489800000        1.8840349674        4.4772448297
+Zn               4.8682160757        0.9334825531        5.1172871312
+O                4.8636566613        0.9306525799        7.1217784116
+Zn               3.2489800000        1.8787549084        7.7055328113
+O                3.2489800000        2.0329566780        9.7594136614
+Al               3.2490200000        3.7522620993       -0.0868785267
+O                3.2490200000        3.7518921833        1.7104381681
+Zn               1.6180611845        4.6945745098        2.5116175273
+O                1.6317397147        4.6869145829        4.4773268575
+Zn               3.2490200000        3.7520134950        5.1217732090
+O                3.2490200000        3.7518537640        7.1098820830
+Zn               1.6272870638        4.6892957282        7.7054404268
+O                1.7603874175        4.6124586024        9.7594327429
+
+CELL_PARAMETERS angstrom
+   6.498000   0.000000   0.000000
+  -3.249000   5.631000   0.000000
+   0.000000   0.000000  10.414000
+
+K_POINTS automatic
+8 8 4 0 0 0
+

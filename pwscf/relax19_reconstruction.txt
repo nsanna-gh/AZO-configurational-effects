@@ -1,0 +1,629 @@
+========== ORIGINAL RELAX OUTPUT ==========
+ Data for JOB [29880,1] offset 0 Total slots allocated 48
+
+ ========================   JOB MAP   ========================
+
+ Data for node: dn28	Num slots: 48	Max slots: 0	Num procs: 1
+ 	Process OMPI jobid: [29880,1] App: 0 Process rank: 0 Bound: socket 0[core 0[hwt 0-1]]:[BB/../../../../../../../../../../../../../../../../../../../../../../..][../../../../../../../../../../../../../../../../../../../../../../../..]
+
+ =============================================================
+
+     Program PWSCF v.7.4.1 starts on 24Aug2025 at 16:30:20 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on      24 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                    24
+
+     MPI processes distributed on     1 nodes
+     8970 MiB available memory on the printing compute node when the environment starts
+ 
+     Reading input from azo_6p25_relax.in
+Warning: card &CELL ignored
+Warning: card     CELL_DYNAMICS = 'BFGS' ignored
+Warning: card     PRESS = 0.0 ignored
+Warning: card     PRESS_CONV_THR = 0.5 ignored
+Warning: card / ignored
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF: wavefunction(s)  4S 3D renormalized
+     file Al.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  3S 3P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+ 
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+ 
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        4993    2507    673               456625   161603   23083
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      12.2794  a.u.
+     unit-cell volume          =    2571.4578 (a.u.)^3
+     number of atoms/cell      =           32
+     number of atomic types    =            3
+     number of electrons       =       279.00
+     number of Kohn-Sham states=          168
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     energy convergence thresh.=      1.0E-06
+     force convergence thresh. =      1.0E-05
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     nstep                     =          200
+
+
+     GPU acceleration is ACTIVE.  1 visible GPUs per MPI rank
+     GPU-aware MPI enabled
+
+
+     GPU used by master process:
+
+        Device Number: 0
+        Device name: NVIDIA A100-PCIE-40GB
+        Compute capability : 80
+        Ratio of single to double precision performance  : 2
+        Memory Clock Rate (KHz): 1215000
+        Memory Bus Width (bits): 5120
+        Peak Memory Bandwidth (GB/s): ******
+
+     celldm(1)=  12.279440  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (  -0.500000   0.866574   0.000000 )  
+               a(3) = (   0.000000   0.000000   1.602647 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.576985 -0.000000 )  
+               b(2) = (  0.000000  1.153969  0.000000 )  
+               b(3) = (  0.000000 -0.000000  0.623968 )  
+
+
+     PseudoPot. # 1 for Zn read from file:
+     ./Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: c608214d9520ac179f507641260889e3
+     Pseudo is Projector augmented-wave + core cor, Zval = 12.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.2.2
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1201 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for Al read from file:
+     ./Al.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 502b6b27b9c6270cab5dd1084b96fa6d
+     Pseudo is Projector augmented-wave + core cor, Zval =  3.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1135 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for O  read from file:
+     ./O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 833c495a5d0f9b75bf046115549bffff
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Zn               12.00    65.38000     Zn( 1.00)
+     Al                3.00    26.98000     Al( 1.00)
+     O                 6.00    15.99000     O ( 1.00)
+
+      2 Sym. Ops. (no inversion) found
+
+
+                                    s                        frac. trans.
+
+      isym =  1     identity                                     
+
+ cryst.   s( 1) = (     1          0          0      )
+                  (     0          1          0      )
+                  (     0          0          1      )
+
+ cart.    s( 1) = (  1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+      isym =  2     inv. 180 deg rotation - cart. axis [1,0,0]   
+
+ cryst.   s( 2) = (    -1          0          0      )
+                  (     1          1          0      )
+                  (     0          0          1      )
+
+ cart.    s( 2) = ( -1.0000000  0.0000000  0.0000000 )
+                  (  0.0000000  1.0000000  0.0000000 )
+                  (  0.0000000  0.0000000  1.0000000 )
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Zn     tau(   1) = (   0.2505035   0.1444099  -0.0159162  )
+         2        O      tau(   2) = (   0.2709636   0.1562339   0.3000389  )
+         3        Zn     tau(   3) = (  -0.0000031   0.2906343   0.3866146  )
+         4        O      tau(   4) = (  -0.0000031   0.2890386   0.6890704  )
+         5        Zn     tau(   5) = (   0.2489981   0.1435448   0.7870243  )
+         6        O      tau(   6) = (   0.2511240   0.1447433   1.0895856  )
+         7        Zn     tau(   7) = (  -0.0000031   0.2875519   1.1882476  )
+         8        O      tau(   8) = (  -0.0000031   0.2867787   1.4967413  )
+         9        Zn     tau(   9) = (   0.0000031   0.5774112  -0.0185708  )
+        10        O      tau(  10) = (   0.0000031   0.5774134   0.2878996  )
+        11        Zn     tau(  11) = (  -0.2482906   0.7209005   0.3866061  )
+        12        O      tau(  12) = (  -0.2496757   0.7217411   0.6890519  )
+        13        Zn     tau(  13) = (   0.0000031   0.5774255   0.7911973  )
+        14        O      tau(  14) = (   0.0000031   0.5773900   1.0954602  )
+        15        Zn     tau(  15) = (  -0.2509337   0.7224412   1.1882563  )
+        16        O      tau(  16) = (  -0.2516292   0.7228608   1.4967498  )
+        17        Zn     tau(  17) = (   0.7494996   0.1444083  -0.0159162  )
+        18        O      tau(  18) = (   0.7290394   0.1562323   0.3000389  )
+        19        Al     tau(  19) = (   0.4999969   0.2885816   0.3873790  )
+        20        O      tau(  20) = (   0.4999969   0.2886309   0.6638949  )
+        21        Zn     tau(  21) = (   0.7510081   0.1435448   0.7870243  )
+        22        O      tau(  22) = (   0.7488821   0.1447433   1.0895856  )
+        23        Zn     tau(  23) = (   0.4999969   0.2886193   1.1887897  )
+        24        O      tau(  24) = (   0.4999969   0.2886301   1.4948211  )
+        25        Zn     tau(  25) = (   0.5000031   0.5768037  -0.0159058  )
+        26        O      tau(  26) = (   0.5000031   0.5531139   0.3000321  )
+        27        Zn     tau(  27) = (   0.2482844   0.7209005   0.3866061  )
+        28        O      tau(  28) = (   0.2496695   0.7217411   0.6890519  )
+        29        Zn     tau(  29) = (   0.5000031   0.5785571   0.7870161  )
+        30        O      tau(  30) = (   0.5000031   0.5760862   1.0895763  )
+        31        Zn     tau(  31) = (   0.2509275   0.7224412   1.1882563  )
+        32        O      tau(  32) = (   0.2516231   0.7228608   1.4967498  )
+
+   Crystallographic axes
+
+     site n.     atom                  positions (cryst. coord.)
+         1        Zn     tau(   1) = (  0.3338257  0.1666445 -0.0099312  )
+         2        O      tau(   2) = (  0.3611082  0.1802890  0.1872146  )
+         3        Zn     tau(   3) = (  0.1676884  0.3353830  0.2412350  )
+         4        O      tau(   4) = (  0.1667677  0.3335416  0.4299577  )
+         5        Zn     tau(   5) = (  0.3318212  0.1656463  0.4910778  )
+         6        O      tau(   6) = (  0.3346387  0.1670293  0.6798663  )
+         7        Zn     tau(   7) = (  0.1659099  0.3318260  0.7414282  )
+         8        O      tau(   8) = (  0.1654638  0.3309338  0.9339183  )
+         9        Zn     tau(   9) = (  0.3331604  0.6663147 -0.0115876  )
+        10        O      tau(  10) = (  0.3331617  0.6663173  0.1796400  )
+        11        Zn     tau(  11) = (  0.1676579  0.8318969  0.2412297  )
+        12        O      tau(  12) = (  0.1667577  0.8328669  0.4299461  )
+        13        Zn     tau(  13) = (  0.3331686  0.6663311  0.4936816  )
+        14        O      tau(  14) = (  0.3331482  0.6662902  0.6835318  )
+        15        Zn     tau(  15) = (  0.1659037  0.8336748  0.7414336  )
+        16        O      tau(  16) = (  0.1654503  0.8341590  0.9339236  )
+        17        Zn     tau(  17) = (  0.8328210  0.1666428 -0.0099312  )
+        18        O      tau(  18) = (  0.8191831  0.1802873  0.1872146  )
+        19        Al     tau(  19) = (  0.6665041  0.3330143  0.2417120  )
+        20        O      tau(  20) = (  0.6665325  0.3330711  0.4142490  )
+        21        Zn     tau(  21) = (  0.8338312  0.1656463  0.4910778  )
+        22        O      tau(  22) = (  0.8323968  0.1670293  0.6798663  )
+        23        Zn     tau(  23) = (  0.6665258  0.3330577  0.7417664  )
+        24        O      tau(  24) = (  0.6665320  0.3330702  0.9327201  )
+        25        Zn     tau(  25) = (  0.8328099  0.6656136 -0.0099247  )
+        26        O      tau(  26) = (  0.8191413  0.6382764  0.1872104  )
+        27        Zn     tau(  27) = (  0.6642329  0.8318969  0.2412297  )
+        28        O      tau(  28) = (  0.6661030  0.8328669  0.4299461  )
+        29        Zn     tau(  29) = (  0.8338216  0.6676370  0.4910726  )
+        30        O      tau(  30) = (  0.8323959  0.6647857  0.6798605  )
+        31        Zn     tau(  31) = (  0.6677649  0.8336748  0.7414336  )
+        32        O      tau(  32) = (  0.6687026  0.8341590  0.9339236  )
+
+     number of k points=    78  Gaussian smearing, width (Ry)=  0.0200
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0078125
+        k(    2) = (   0.0000000   0.0000000   0.1559919), wk =   0.0156250
+        k(    3) = (   0.0000000   0.0000000  -0.3119839), wk =   0.0078125
+        k(    4) = (   0.0000000   0.1442461   0.0000000), wk =   0.0156250
+        k(    5) = (   0.0000000   0.1442461   0.1559919), wk =   0.0156250
+        k(    6) = (   0.0000000   0.1442461  -0.3119839), wk =   0.0156250
+        k(    7) = (   0.0000000   0.2884923   0.0000000), wk =   0.0156250
+        k(    8) = (   0.0000000   0.2884923   0.1559919), wk =   0.0156250
+        k(    9) = (   0.0000000   0.2884923  -0.3119839), wk =   0.0156250
+        k(   10) = (   0.0000000   0.4327384   0.0000000), wk =   0.0156250
+        k(   11) = (   0.0000000   0.4327384   0.1559919), wk =   0.0156250
+        k(   12) = (   0.0000000   0.4327384  -0.3119839), wk =   0.0156250
+        k(   13) = (   0.0000000  -0.5769845   0.0000000), wk =   0.0078125
+        k(   14) = (   0.0000000  -0.5769845   0.1559919), wk =   0.0156250
+        k(   15) = (   0.0000000  -0.5769845  -0.3119839), wk =   0.0078125
+        k(   16) = (   0.1250000   0.0721231   0.0000000), wk =   0.0312500
+        k(   17) = (   0.1250000   0.0721231   0.1559919), wk =   0.0312500
+        k(   18) = (   0.1250000   0.0721231  -0.3119839), wk =   0.0312500
+        k(   19) = (   0.1250000   0.2163692   0.0000000), wk =   0.0312500
+        k(   20) = (   0.1250000   0.2163692   0.1559919), wk =   0.0312500
+        k(   21) = (   0.1250000   0.2163692  -0.3119839), wk =   0.0312500
+        k(   22) = (   0.1250000   0.3606153   0.0000000), wk =   0.0312500
+        k(   23) = (   0.1250000   0.3606153   0.1559919), wk =   0.0312500
+        k(   24) = (   0.1250000   0.3606153  -0.3119839), wk =   0.0312500
+        k(   25) = (   0.1250000   0.5048615   0.0000000), wk =   0.0312500
+        k(   26) = (   0.1250000   0.5048615   0.1559919), wk =   0.0312500
+        k(   27) = (   0.1250000   0.5048615  -0.3119839), wk =   0.0312500
+        k(   28) = (   0.2500000   0.1442461   0.0000000), wk =   0.0312500
+        k(   29) = (   0.2500000   0.1442461   0.1559919), wk =   0.0312500
+        k(   30) = (   0.2500000   0.1442461  -0.3119839), wk =   0.0312500
+        k(   31) = (   0.2500000   0.2884923   0.0000000), wk =   0.0312500
+        k(   32) = (   0.2500000   0.2884923   0.1559919), wk =   0.0312500
+        k(   33) = (   0.2500000   0.2884923  -0.3119839), wk =   0.0312500
+        k(   34) = (   0.2500000   0.4327384   0.0000000), wk =   0.0312500
+        k(   35) = (   0.2500000   0.4327384   0.1559919), wk =   0.0312500
+        k(   36) = (   0.2500000   0.4327384  -0.3119839), wk =   0.0312500
+        k(   37) = (   0.2500000   0.5769845   0.0000000), wk =   0.0156250
+        k(   38) = (   0.2500000   0.5769845   0.1559919), wk =   0.0312500
+        k(   39) = (   0.2500000   0.5769845  -0.3119839), wk =   0.0156250
+        k(   40) = (   0.2500000   0.0000000   0.0000000), wk =   0.0156250
+        k(   41) = (   0.2500000   0.0000000   0.1559919), wk =   0.0312500
+        k(   42) = (   0.2500000   0.0000000  -0.3119839), wk =   0.0156250
+        k(   43) = (   0.3750000   0.2163692   0.0000000), wk =   0.0312500
+        k(   44) = (   0.3750000   0.2163692   0.1559919), wk =   0.0312500
+        k(   45) = (   0.3750000   0.2163692  -0.3119839), wk =   0.0312500
+        k(   46) = (   0.3750000   0.3606153   0.0000000), wk =   0.0312500
+        k(   47) = (   0.3750000   0.3606153   0.1559919), wk =   0.0312500
+        k(   48) = (   0.3750000   0.3606153  -0.3119839), wk =   0.0312500
+        k(   49) = (   0.3750000   0.5048615   0.0000000), wk =   0.0312500
+        k(   50) = (   0.3750000   0.5048615   0.1559919), wk =   0.0312500
+        k(   51) = (   0.3750000   0.5048615  -0.3119839), wk =   0.0312500
+        k(   52) = (   0.3750000  -0.0721231   0.0000000), wk =   0.0312500
+        k(   53) = (   0.3750000  -0.0721231   0.1559919), wk =   0.0312500
+        k(   54) = (   0.3750000  -0.0721231  -0.3119839), wk =   0.0312500
+        k(   55) = (  -0.5000000  -0.2884923   0.0000000), wk =   0.0156250
+        k(   56) = (  -0.5000000  -0.2884923   0.1559919), wk =   0.0312500
+        k(   57) = (  -0.5000000  -0.2884923  -0.3119839), wk =   0.0156250
+        k(   58) = (  -0.5000000  -0.1442461   0.0000000), wk =   0.0312500
+        k(   59) = (  -0.5000000  -0.1442461   0.1559919), wk =   0.0312500
+        k(   60) = (  -0.5000000  -0.1442461  -0.3119839), wk =   0.0312500
+        k(   61) = (  -0.5000000   0.0000000   0.0000000), wk =   0.0156250
+        k(   62) = (  -0.5000000   0.0000000   0.1559919), wk =   0.0312500
+        k(   63) = (  -0.5000000   0.0000000  -0.3119839), wk =   0.0156250
+        k(   64) = (   0.0000000   0.1442461  -0.1559919), wk =   0.0156250
+        k(   65) = (   0.0000000   0.2884923  -0.1559919), wk =   0.0156250
+        k(   66) = (   0.0000000   0.4327384  -0.1559919), wk =   0.0156250
+        k(   67) = (  -0.1250000   0.0721231  -0.1559919), wk =   0.0312500
+        k(   68) = (  -0.1250000   0.2163692  -0.1559919), wk =   0.0312500
+        k(   69) = (  -0.1250000   0.3606153  -0.1559919), wk =   0.0312500
+        k(   70) = (  -0.1250000   0.5048615  -0.1559919), wk =   0.0312500
+        k(   71) = (  -0.2500000   0.1442461  -0.1559919), wk =   0.0312500
+        k(   72) = (  -0.2500000   0.2884923  -0.1559919), wk =   0.0312500
+        k(   73) = (  -0.2500000   0.4327384  -0.1559919), wk =   0.0312500
+        k(   74) = (  -0.3750000   0.2163692  -0.1559919), wk =   0.0312500
+        k(   75) = (  -0.3750000   0.3606153  -0.1559919), wk =   0.0312500
+        k(   76) = (  -0.3750000   0.5048615  -0.1559919), wk =   0.0312500
+        k(   77) = (  -0.3750000  -0.0721231  -0.1559919), wk =   0.0312500
+        k(   78) = (   0.5000000  -0.1442461  -0.1559919), wk =   0.0312500
+
+                       cryst. coord.
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0078125
+        k(    2) = (   0.0000000   0.0000000   0.2500000), wk =   0.0156250
+        k(    3) = (   0.0000000   0.0000000  -0.5000000), wk =   0.0078125
+        k(    4) = (   0.0000000   0.1250000   0.0000000), wk =   0.0156250
+        k(    5) = (   0.0000000   0.1250000   0.2500000), wk =   0.0156250
+        k(    6) = (   0.0000000   0.1250000  -0.5000000), wk =   0.0156250
+        k(    7) = (   0.0000000   0.2500000   0.0000000), wk =   0.0156250
+
+========== RELAX INPUT TEMPLATE ==========
+&CONTROL
+    calculation = 'relax'
+    restart_mode = 'from_scratch'
+    pseudo_dir = './'
+    outdir = './'
+    prefix = 'azo_sites1923'
+    etot_conv_thr = 1.0D-6
+    verbosity = 'high'
+/
+
+&SYSTEM
+    ibrav = 0
+    nat = 32
+    ntyp = 3
+    ecutwfc = 60.0
+    ecutrho = 480.0
+    occupations = 'smearing'
+    smearing = 'gaussian'
+    degauss = 0.005
+    nspin = 1
+    tot_charge = 0
+    input_dft = 'PBE'
+/
+
+&ELECTRONS
+    electron_maxstep = 200
+    conv_thr = 1.0D-8
+    mixing_beta = 0.7
+    mixing_mode = 'plain'
+    mixing_ndim = 8
+    diagonalization = 'david'
+    diago_david_ndim = 4
+    diago_full_acc = .true.
+/
+
+&IONS
+    ion_dynamics = 'bfgs'
+    upscale = 10.0
+/
+
+ATOMIC_SPECIES
+Zn  65.38  Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF
+Al  26.98  Al.pbe-n-kjpaw_psl.1.0.0.UPF
+O   15.99  O.pbe-n-kjpaw_psl.0.1.UPF
+
+! Azo relax carried out w/o Up correction to speedup calculation
+!HUBBARD ortho-atomic
+!U Zn-3d 10.0
+!U O-2p 7.0
+
+ATOMIC_POSITIONS angstrom
+Zn               1.6293033868        0.9392404997       -0.1019040846
+O                1.7573171283        1.0132361304        1.9513431668
+Zn              -0.0000200000        1.8931310538        2.5136489558
+O               -0.0000200000        1.8774237420        4.4790718204
+Zn               1.6195392771        0.9336415603        5.1127098141
+O                1.6310696112        0.9401332380        7.0796166411
+Zn              -0.0000200000        1.8688187000        7.7214827454
+O               -0.0000200000        1.8613217235        9.7258499688
+Zn               0.0000200000        3.7519852457       -0.1242811236
+O                0.0000200000        3.7520152878        1.8672252919
+Zn              -1.6094230204        4.6821416599        2.5135794269
+O               -1.6230467964        4.6902457607        4.4789514613
+Zn               0.0000200000        3.7521022419        5.1406282269
+O                0.0000200000        3.7518959314        7.1185519840
+Zn              -1.6303288344        4.6942928344        7.7215169579
+O               -1.6369299871        4.6982085648        9.7258982129
+Zn               4.8687166132        0.9392304997       -0.1019040846
+O                4.7407028717        1.0132261304        1.9513431668
+Al               3.2489800000        1.8752198407        2.5148525061
+O                3.2489800000        1.8755217069        4.3132442849
+Zn               4.8785007229        0.9336415603        5.1127098141
+O                4.8669703888        0.9401332380        7.0796166411
+Al               3.2489800000        1.8754435248        7.7232983376
+O                3.2489800000        1.8755222731        9.7118442698
+Zn               3.2490200000        3.7463119829       -0.1018389676
+O                3.2490200000        3.5981096165        1.9513229013
+Zn               1.6093830204        4.6821416599        2.5135794269
+O                1.6230067964        4.6902457607        4.4789514613
+Zn               3.2490200000        3.7576527821        5.1126646755
+O                3.2490200000        3.7442438506        7.0795709302
+Zn               1.6302888344        4.6942928344        7.7215169579
+O                1.6368899871        4.6982085648        9.7258982129
+
+CELL_PARAMETERS angstrom
+   6.498000   0.000000   0.000000
+  -3.249000   5.631000   0.000000
+   0.000000   0.000000  10.414000
+
+K_POINTS automatic
+6 6 4 0 0 0
+
+
+========== RELAX OUTPUT PARAMETERS ==========
+30:Warning: card     CELL_DYNAMICS = 'BFGS' ignored
+44:     Exchange-correlation= PBE
+72:     kinetic-energy cutoff     =      60.0000  Ry
+73:     charge density cutoff     =     480.0000  Ry
+74:     scf convergence threshold =      1.0E-08
+75:     mixing beta               =       0.3000
+79:     Exchange-correlation= PBE
+262:     number of k points=    78  Gaussian smearing, width (Ry)=  0.0200
+4365:     smearing contrib. (-TS)   =      -0.00343461 Ry
+4549:     The Hubbard contrib.    to forces
+4654:     hubbard stress (kbar)      0.00      0.00      0.00
+4683:     BFGS Geometry Optimization
+4688:     number of bfgs steps    =   0
+4692:     new trust radius        =       0.0024497818 bohr
+8513:     smearing contrib. (-TS)   =      -0.00343271 Ry
+8697:     The Hubbard contrib.    to forces
+8802:     hubbard stress (kbar)      0.00      0.00      0.00
+8834:     number of bfgs steps    =   1
+8841:     new trust radius        =       0.0026947600 bohr
+12662:     smearing contrib. (-TS)   =      -0.00343055 Ry
+12846:     The Hubbard contrib.    to forces
+12952:     hubbard stress (kbar)      0.00      0.00      0.00
+12984:     number of bfgs steps    =   2
+12991:     new trust radius        =       0.0019809193 bohr
+16812:     smearing contrib. (-TS)   =      -0.00342889 Ry
+16996:     The Hubbard contrib.    to forces
+17102:     hubbard stress (kbar)      0.00      0.00      0.00
+17134:     number of bfgs steps    =   3
+17141:     new trust radius        =       0.0011022936 bohr
+20944:     smearing contrib. (-TS)   =      -0.00342823 Ry
+21128:     The Hubbard contrib.    to forces
+21234:     hubbard stress (kbar)      0.00      0.00      0.00
+21266:     number of bfgs steps    =   4
+21273:     new trust radius        =       0.0012452180 bohr
+25094:     smearing contrib. (-TS)   =      -0.00342802 Ry
+25278:     The Hubbard contrib.    to forces
+25384:     hubbard stress (kbar)      0.00      0.00      0.00
+25416:     number of bfgs steps    =   5
+25423:     new trust radius        =       0.0013697398 bohr
+29244:     smearing contrib. (-TS)   =      -0.00342773 Ry
+29428:     The Hubbard contrib.    to forces
+29534:     hubbard stress (kbar)      0.00      0.00      0.00
+29566:     number of bfgs steps    =   6
+29573:     new trust radius        =       0.0007866670 bohr
+33406:     smearing contrib. (-TS)   =      -0.00342777 Ry
+33590:     The Hubbard contrib.    to forces
+33696:     hubbard stress (kbar)      0.00      0.00      0.00
+33728:     number of bfgs steps    =   7
+33735:     new trust radius        =       0.0006396763 bohr
+37558:     smearing contrib. (-TS)   =      -0.00342785 Ry
+37742:     The Hubbard contrib.    to forces
+37848:     hubbard stress (kbar)      0.00      0.00      0.00
+37880:     number of bfgs steps    =   8
+37887:     new trust radius        =       0.0007036439 bohr
+41710:     smearing contrib. (-TS)   =      -0.00342785 Ry
+41894:     The Hubbard contrib.    to forces
+42000:     hubbard stress (kbar)      0.00      0.00      0.00
+42032:     number of bfgs steps    =   9
+42039:     new trust radius        =       0.0005498366 bohr
+45866:     smearing contrib. (-TS)   =      -0.00342786 Ry
+46050:     The Hubbard contrib.    to forces
+46156:     hubbard stress (kbar)      0.00      0.00      0.00
+46188:     number of bfgs steps    =  10
+46195:     new trust radius        =       0.0006497823 bohr
+50018:     smearing contrib. (-TS)   =      -0.00342778 Ry
+50202:     The Hubbard contrib.    to forces
+50308:     hubbard stress (kbar)      0.00      0.00      0.00
+50340:     number of bfgs steps    =  11
+50347:     new trust radius        =       0.0003674041 bohr
+54169:     smearing contrib. (-TS)   =      -0.00342773 Ry
+54353:     The Hubbard contrib.    to forces
+54459:     hubbard stress (kbar)      0.00      0.00      0.00
+54491:     number of bfgs steps    =  12
+54498:     new trust radius        =       0.0004041445 bohr
+58316:     smearing contrib. (-TS)   =      -0.00342769 Ry
+58500:     The Hubbard contrib.    to forces
+58606:     hubbard stress (kbar)      0.00      0.00      0.00
+58638:     number of bfgs steps    =  13
+58645:     new trust radius        =       0.0003973229 bohr
+62468:     smearing contrib. (-TS)   =      -0.00342764 Ry
+
+========== FINAL RELAX INFORMATION ==========
+Zn               3.2490200000        3.7463119829       -0.1018389676
+O                3.2490200000        3.5981096165        1.9513229013
+Zn               1.6093830204        4.6821416599        2.5135794269
+O                1.6230067964        4.6902457607        4.4789514613
+Zn               3.2490200000        3.7576527821        5.1126646755
+O                3.2490200000        3.7442438506        7.0795709302
+Zn               1.6302888344        4.6942928344        7.7215169579
+O                1.6368899871        4.6982085648        9.7258982129
+End final coordinates
+
+
+
+     Writing all to output data dir ./azo_6p25.save/ :
+     XML data file, charge density, pseudopotentials, collected wavefunctions
+ 
+     init_run     :     17.35s CPU     76.15s WALL (       1 calls)
+     electrons    :   2168.23s CPU   1857.44s WALL (      17 calls)
+     update_pot   :    195.72s CPU    118.50s WALL (      16 calls)
+     forces       :     39.24s CPU     37.39s WALL (      17 calls)
+     stress       :     55.74s CPU     54.60s WALL (      17 calls)
+
+     Called by init_run:
+     wfcinit      :      3.71s CPU      5.53s WALL (       1 calls)
+     wfcinit:atom :      0.20s CPU      0.21s WALL (      78 calls)
+     wfcinit:wfcr :      2.72s CPU      2.80s WALL (      78 calls)
+     potinit      :     12.20s CPU      7.53s WALL (       1 calls)
+     hinit0       :      1.10s CPU     62.59s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :   1112.84s CPU   1124.84s WALL (      93 calls)
+     sum_band     :    201.02s CPU    209.52s WALL (      93 calls)
+     v_of_rho     :     19.15s CPU     12.50s WALL (      94 calls)
+     v_h          :     17.97s CPU     11.18s WALL (      94 calls)
+     v_xc         :      1.58s CPU      1.74s WALL (     128 calls)
+     newd         :      3.17s CPU      3.19s WALL (      94 calls)
+                                        3.19s GPU  (      94 calls)
+     PAW_pot      :   1035.14s CPU    629.21s WALL (     110 calls)
+     mix_rho      :      1.84s CPU      2.13s WALL (      93 calls)
+
+     Called by c_bands:
+     init_us_2    :     17.57s CPU     17.46s WALL (   18486 calls)
+     cegterg      :    865.39s CPU    867.89s WALL (    7254 calls)
+
+     Called by sum_band:
+     sum_band:wei :      0.37s CPU      0.39s WALL (      93 calls)
+     sum_band:loo :    193.36s CPU    201.42s WALL (      93 calls)
+     sum_band:buf :    102.91s CPU    111.01s WALL (    7254 calls)
+     sum_band:ini :      6.71s CPU      6.68s WALL (    7254 calls)
+     sum_band:cal :      0.40s CPU      0.40s WALL (    8502 calls)
+     sum_band:bec :     19.34s CPU     19.38s WALL (    8502 calls)
+     addusdens    :      2.78s CPU      2.85s WALL (      93 calls)
+                                        2.85s GPU  (      93 calls)
+     addusd:skk   :      0.08s CPU      0.08s WALL (     279 calls)
+                                        0.08s GPU  (     279 calls)
+
+     Called by *egterg:
+     cdiaghg      :    311.50s CPU    312.80s WALL (   47288 calls)
+                                      312.56s GPU  (   47288 calls)
+     cegterg:over :     54.93s CPU     55.35s WALL (   42530 calls)
+     cegterg:upda :     39.66s CPU     39.29s WALL (   42530 calls)
+     cegterg:last :      8.41s CPU      8.33s WALL (    8034 calls)
+     h_psi        :    389.99s CPU    391.59s WALL (   49862 calls)
+                                      390.90s GPU  (   49862 calls)
+     s_psi        :     35.70s CPU     36.07s WALL (   49862 calls)
+     g_psi        :      0.19s CPU      5.01s WALL (   42530 calls)
+                                        4.78s GPU  (   42530 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      1.79s CPU     23.24s WALL (   49862 calls)
+                                       22.98s GPU  (   49862 calls)
+     vloc_psi     :    319.06s CPU    320.06s WALL (   49862 calls)
+                                      319.80s GPU  (   49862 calls)
+     add_vuspsi   :     26.72s CPU     44.24s WALL (   49862 calls)
+                                       43.95s GPU  (   49862 calls)
+
+     General routines
+     calbec       :      2.39s CPU      2.42s WALL (   80906 calls)
+     fft          :      2.03s CPU     63.81s WALL (    1645 calls)
+                                       61.99s GPU  (    1551 calls)
+     ffts         :      0.73s CPU      0.73s WALL (     187 calls)
+                                        0.01s GPU  (      93 calls)
+     fftw         :      5.82s CPU    268.18s WALL (  550820 calls)
+                                      265.21s GPU  (  550820 calls)
+     interpolate  :      3.24s CPU      3.27s WALL (      94 calls)
+     davcio       :      0.07s CPU      2.21s WALL (      78 calls)
+ 
+     Parallel routines
+
+     PAW routines
+     PAW_pot      :   1035.14s CPU    629.21s WALL (     110 calls)
+     PAW_symme    :      0.07s CPU      0.06s WALL (     203 calls)
+ 
+     PWSCF        :  42m 8.47s CPU  36m57.26s WALL
+
+ 
+   This run was terminated on:  17: 7:18  24Aug2025            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

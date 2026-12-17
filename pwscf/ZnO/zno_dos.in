@@ -1,0 +1,8 @@
+&DOS
+    prefix = 'zno_wurtzite'
+    outdir = './'
+    fildos = 'zno_wurtzite.dos'
+    Emin = -15.0
+    Emax = 15.0
+    DeltaE = 0.02
+/
